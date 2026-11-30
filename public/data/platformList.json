@@ -1,0 +1,386 @@
+[
+  {
+    "id": 4,
+    "name": "Solorbit",
+    "code": "SOLORBIT",
+    "status": "ON",
+    "logo": "/icons/platforms/solorbit.png",
+    "openType": true,
+    "sort": 22,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "https://upload-us.b83.xyz/1716276406778/icon_slots_pp.png",
+        "gameTypeSort": 6,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "VIDEO",
+        "background": "",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Emberkite",
+    "code": "EMBERKITE",
+    "status": "ON",
+    "logo": "/icons/platforms/emberkite.png",
+    "openType": true,
+    "sort": 20,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "FISHING",
+        "background": "",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "CHESS",
+        "background": "",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 2,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Limeflare",
+    "code": "LIMEFLARE",
+    "status": "ON",
+    "logo": "/icons/platforms/limeflare.png",
+    "openType": true,
+    "sort": 19,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Cometline",
+    "code": "COMETLINE",
+    "status": "ON",
+    "logo": "/icons/platforms/cometline.png",
+    "openType": true,
+    "sort": 18,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 5,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Prismgrid",
+    "code": "PRISMGRID",
+    "status": "ON",
+    "logo": "/icons/platforms/prismgrid.png",
+    "openType": true,
+    "sort": 17,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 3,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Aurashard",
+    "code": "AURASHARD",
+    "status": "ON",
+    "logo": "/icons/platforms/aurashard.png",
+    "openType": true,
+    "sort": 16,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "https://upload-us.b83.xyz/s1/1746881131767/JDB_0_14042.jpg",
+        "gameTypeSort": 8,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746881144682/JDB_0_8049.jpg"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Peakmint",
+    "code": "PEAKMINT",
+    "status": "ON",
+    "logo": "/icons/platforms/peakmint.png",
+    "openType": true,
+    "sort": 15,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "FISHING",
+        "background": "https://upload.po7.xyz/2dd240ad-7e0b-49c6-8f26-04f0fb8913b7.jpg",
+        "gameTypeSort": 6,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "SPORTS",
+        "background": "https://upload-us.b83.xyz/1718256554812/Frame455.jpg",
+        "gameTypeSort": 2,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "VIDEO",
+        "background": "https://upload.po7.xyz/cbbb8d95-327f-46a6-8311-4aed8735fa19.jpg",
+        "gameTypeSort": 3,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "CHESS",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_1.jpg",
+        "gameTypeSort": 5,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      },
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_3.jpg",
+        "gameTypeSort": 4,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Vortello",
+    "code": "VORTELLO",
+    "status": "ON",
+    "logo": "/icons/platforms/vortello.png",
+    "openType": true,
+    "sort": 14,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 7,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Dawnhalo",
+    "code": "DAWNHALO",
+    "status": "ON",
+    "logo": "/icons/platforms/dawnhalo.png",
+    "openType": true,
+    "sort": 12,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "VIDEO",
+        "background": "",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Mintflag",
+    "code": "MINTFLAG",
+    "status": "ON",
+    "logo": "/icons/platforms/mintflag.png",
+    "openType": true,
+    "sort": 11,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 10,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Tilebyte",
+    "code": "TILEBYTE",
+    "status": "ON",
+    "logo": "/icons/platforms/tilebyte.png",
+    "openType": true,
+    "sort": 10,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_1.jpg",
+        "gameTypeSort": 16,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Jellyglow",
+    "code": "JELLYGLOW",
+    "status": "ON",
+    "logo": "/icons/platforms/jellyglow.png",
+    "openType": true,
+    "sort": 1,
+    "gameTypes": [
+      {
+        "target": "hall",
+        "gameType": "CHESS",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_3.jpg",
+        "gameTypeSort": 2,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746881013480/0.jpg"
+      },
+      {
+        "target": "hall",
+        "gameType": "ELECTRONIC",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_2.jpg",
+        "gameTypeSort": 13,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746881896510/03.jpg"
+      },
+      {
+        "target": "hall",
+        "gameType": "FISHING",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/FISHING/FISHING_1.jpg",
+        "gameTypeSort": 3,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746881040920/0.jpg"
+      },
+      {
+        "target": "hall",
+        "gameType": "SPORTS",
+        "background": "https://uploads4sys.po7.xyz/gameManageBG/SPORTS/SPORTS_1.jpg",
+        "gameTypeSort": 5,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746881092247/40.jpg"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Bubbleloop",
+    "code": "BUBBLELOOP",
+    "status": "ON",
+    "logo": "/icons/platforms/bubbleloop.png",
+    "openType": true,
+    "sort": 1,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 12,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Pulsearc",
+    "code": "PULSEARC",
+    "status": "ON",
+    "logo": "/icons/platforms/pulsearc.png",
+    "openType": false,
+    "sort": 1,
+    "gameTypes": [
+      {
+        "target": "hall",
+        "gameType": "SPORTS",
+        "background": "https://upload-us.b83.xyz/1718348517533/11.png",
+        "gameTypeSort": 2,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746880683880/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Tidepath",
+    "code": "TIDEPATH",
+    "status": "ON",
+    "logo": "/icons/platforms/tidepath.png",
+    "openType": true,
+    "sort": 1,
+    "gameTypes": [
+      {
+        "target": "hall",
+        "gameType": "SPORTS",
+        "background": "https://upload-us.b83.xyz/1718720497246/1.png",
+        "gameTypeSort": 1,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": "https://upload-us.b83.xyz/s1/1746880985652/04.jpg"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Ambermoon",
+    "code": "AMBERMOON",
+    "status": "ON",
+    "logo": "/icons/platforms/ambermoon.png",
+    "openType": true,
+    "sort": 1,
+    "gameTypes": [
+      {
+        "target": "gameList",
+        "gameType": "ELECTRONIC",
+        "background": "",
+        "gameTypeSort": 15,
+        "gameTypeStatus": "ON",
+        "secondaryBackground": ""
+      }
+    ]
+  }
+]

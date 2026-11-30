@@ -1,0 +1,140 @@
+[
+  {
+    "gameType": "SPORTS",
+    "gameTypeSort": 3,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 0,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 1,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": null,
+        "background": "",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "gameType": "VIDEO",
+    "gameTypeSort": 1,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 1,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 1,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": 211,
+        "background": "",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "gameType": "CHESS",
+    "gameTypeSort": 1,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 0,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 1,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": null,
+        "background": "",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "gameType": "ELECTRONIC",
+    "gameTypeSort": 1,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 1,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 99999,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": 924,
+        "background": "https://upload-us.b83.xyz/1716276406778/icon_slots_pp.png",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "gameType": "FISHING",
+    "gameTypeSort": 1,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 0,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 1,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": null,
+        "background": "",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  },
+  {
+    "gameType": "LOTTERY",
+    "gameTypeSort": 1,
+    "gameTypeStatus": "ON",
+    "platformList": [
+      {
+        "id": 4,
+        "hot": 0,
+        "code": "SOLORBIT",
+        "logo": "/icons/platforms/solorbit.png",
+        "name": "Solorbit",
+        "sort": 1,
+        "status": "ON",
+        "target": "gameList",
+        "hotSort": 1,
+        "openType": 1,
+        "gameCount": null,
+        "background": "",
+        "restriction": 0,
+        "secondaryBackground": ""
+      }
+    ]
+  }
+]
