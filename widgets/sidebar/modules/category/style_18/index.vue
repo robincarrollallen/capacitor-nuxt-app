@@ -6,9 +6,9 @@ const gameStore = useGameStore()
 <template>
 	<section class="game-category-wrap">
 		<div class="game-category-icon" />
-		<div v-for="{ gameType, labelKey } in gameStore.homeCategories" :key="gameType" class="game-category-item">
-			<span class="game-category-item-icon" :style="sortIconPosition[labelKey]" />
-			<span class="game-category-item-title">{{ $t(`sort.${labelKey}`) }}</span>
+		<div v-for="{ gameType } in gameStore.homeCategories" :key="gameType" class="game-category-item">
+			<span class="game-category-item-icon" :style="sortIconPosition[gameType]" />
+			<span class="game-category-item-title">{{ $t(`sort.${gameType}`) }}</span>
 		</div>
 	</section>
 </template>

@@ -22,13 +22,13 @@ export function useSortTabLogic(props: Recordable = {}) {
   })
   const homeList = computed(() => {
     return gameStore.homeCategories.map((item) => {
-      const { gameType, labelKey } = item
+      const { gameType } = item
       return {
         ...item,
         id: gameType,
-        code: labelKey,
-        name: t(`sort.${labelKey}`),
-        categoryIconStyle: props.getCategoryIconStyle(labelKey),
+        code: gameType,
+        name: t(`sort.${gameType}`),
+        categoryIconStyle: props.getCategoryIconStyle(gameType),
         platformList: item.platformList.map((platform) => {
           return {
             ...platform,

@@ -6,10 +6,10 @@ export const useCategoryLogic = (props: Recordable) => {
 	const isGameCategory = computed(() => tenantStore.tenantInfo?.homeNavType === 'GameType')
 
 	/** Game category list */
-	const gameCategoryList = computed(() => gameStore.homeCategories.map(({ gameType, labelKey }) => ({
+	const gameCategoryList = computed(() => gameStore.homeCategories.map(({ gameType }) => ({
 		gameType,
-		name: t(`sort.${labelKey}`),
-		iconStyle: props.getCategoryIconStyle(labelKey),
+		name: t(`sort.${gameType}`),
+		iconStyle: props.getCategoryIconStyle(gameType),
 	})))
 
 	/** Platform category list */

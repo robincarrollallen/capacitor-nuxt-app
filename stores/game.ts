@@ -3,14 +3,8 @@ import gameListData from "public/data/gameList.json"
 import homeListData from "public/data/homeList.json"
 import platformListData from "public/data/platformList.json"
 
-const categoryLabels = [
-  ["ELECTRONIC", "ACTION"],
-  ["SPORTS", "JUMPING"],
-  ["VIDEO", "SHOOTING"],
-  ["CHESS", "STRATEGY"],
-  ["FISHING", "ADVENTURE"],
-  ["LOTTERY", "THREE_D"],
-] as const
+/** 首页分类显示顺序 */
+const categoryOrder = ["ACTION", "JUMPING", "SHOOTING", "STRATEGY", "ADVENTURE", "THREE_D"] as const
 
 export const useGameStore = defineStore("game", () => {
   const gameList = ref(gameListData) // Game list
@@ -18,9 +12,9 @@ export const useGameStore = defineStore("game", () => {
   const platformList = ref(platformListData) // Platform list
   const homeHotList = ref(hotListData.filter(item => item.logoFlag || item.logo)) // Home hot game list
 
-  const homeCategories = computed(() => categoryLabels.flatMap(([gameType, labelKey]) => {
+  const homeCategories = computed(() => categoryOrder.flatMap((gameType) => {
     const category = homeList.value.find(item => item.gameType === gameType)
-    return category ? [{ ...category, gameType, labelKey }] : []
+    return category ? [category] : []
   }))
 
   const homePlatformList = computed(() => {

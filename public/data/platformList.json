@@ -10,7 +10,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "https://upload-us.b83.xyz/1716276406778/icon_slots_pp.png",
         "gameTypeSort": 6,
         "gameTypeStatus": "ON",
@@ -18,7 +18,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "VIDEO",
+        "gameType": "SHOOTING",
         "background": "",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -37,7 +37,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "FISHING",
+        "gameType": "ADVENTURE",
         "background": "",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -45,7 +45,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "CHESS",
+        "gameType": "STRATEGY",
         "background": "",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -53,7 +53,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 2,
         "gameTypeStatus": "ON",
@@ -72,7 +72,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -91,7 +91,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 5,
         "gameTypeStatus": "ON",
@@ -110,7 +110,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 3,
         "gameTypeStatus": "ON",
@@ -129,7 +129,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "https://upload-us.b83.xyz/s1/1746881131767/JDB_0_14042.jpg",
         "gameTypeSort": 8,
         "gameTypeStatus": "ON",
@@ -148,7 +148,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "FISHING",
+        "gameType": "ADVENTURE",
         "background": "https://upload.po7.xyz/2dd240ad-7e0b-49c6-8f26-04f0fb8913b7.jpg",
         "gameTypeSort": 6,
         "gameTypeStatus": "ON",
@@ -156,7 +156,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "SPORTS",
+        "gameType": "JUMPING",
         "background": "https://upload-us.b83.xyz/1718256554812/Frame455.jpg",
         "gameTypeSort": 2,
         "gameTypeStatus": "ON",
@@ -164,7 +164,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "VIDEO",
+        "gameType": "SHOOTING",
         "background": "https://upload.po7.xyz/cbbb8d95-327f-46a6-8311-4aed8735fa19.jpg",
         "gameTypeSort": 3,
         "gameTypeStatus": "ON",
@@ -172,7 +172,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "CHESS",
+        "gameType": "STRATEGY",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_1.jpg",
         "gameTypeSort": 5,
         "gameTypeStatus": "ON",
@@ -180,7 +180,7 @@
       },
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_3.jpg",
         "gameTypeSort": 4,
         "gameTypeStatus": "ON",
@@ -199,7 +199,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 7,
         "gameTypeStatus": "ON",
@@ -218,7 +218,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "VIDEO",
+        "gameType": "SHOOTING",
         "background": "",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -237,7 +237,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 10,
         "gameTypeStatus": "ON",
@@ -256,7 +256,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_1.jpg",
         "gameTypeSort": 16,
         "gameTypeStatus": "ON",
@@ -275,7 +275,7 @@
     "gameTypes": [
       {
         "target": "hall",
-        "gameType": "CHESS",
+        "gameType": "STRATEGY",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_3.jpg",
         "gameTypeSort": 2,
         "gameTypeStatus": "ON",
@@ -283,7 +283,7 @@
       },
       {
         "target": "hall",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/CHESS/CHESS_2.jpg",
         "gameTypeSort": 13,
         "gameTypeStatus": "ON",
@@ -291,7 +291,7 @@
       },
       {
         "target": "hall",
-        "gameType": "FISHING",
+        "gameType": "ADVENTURE",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/FISHING/FISHING_1.jpg",
         "gameTypeSort": 3,
         "gameTypeStatus": "ON",
@@ -299,7 +299,7 @@
       },
       {
         "target": "hall",
-        "gameType": "SPORTS",
+        "gameType": "JUMPING",
         "background": "https://uploads4sys.po7.xyz/gameManageBG/SPORTS/SPORTS_1.jpg",
         "gameTypeSort": 5,
         "gameTypeStatus": "ON",
@@ -318,7 +318,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 12,
         "gameTypeStatus": "ON",
@@ -337,7 +337,7 @@
     "gameTypes": [
       {
         "target": "hall",
-        "gameType": "SPORTS",
+        "gameType": "JUMPING",
         "background": "https://upload-us.b83.xyz/1718348517533/11.png",
         "gameTypeSort": 2,
         "gameTypeStatus": "ON",
@@ -356,7 +356,7 @@
     "gameTypes": [
       {
         "target": "hall",
-        "gameType": "SPORTS",
+        "gameType": "JUMPING",
         "background": "https://upload-us.b83.xyz/1718720497246/1.png",
         "gameTypeSort": 1,
         "gameTypeStatus": "ON",
@@ -375,7 +375,7 @@
     "gameTypes": [
       {
         "target": "gameList",
-        "gameType": "ELECTRONIC",
+        "gameType": "ACTION",
         "background": "",
         "gameTypeSort": 15,
         "gameTypeStatus": "ON",

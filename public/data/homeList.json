@@ -1,6 +1,6 @@
 [
   {
-    "gameType": "SPORTS",
+    "gameType": "JUMPING",
     "gameTypeSort": 3,
     "gameTypeStatus": "ON",
     "platformList": [
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "gameType": "VIDEO",
+    "gameType": "SHOOTING",
     "gameTypeSort": 1,
     "gameTypeStatus": "ON",
     "platformList": [
@@ -46,7 +46,7 @@
     ]
   },
   {
-    "gameType": "CHESS",
+    "gameType": "STRATEGY",
     "gameTypeSort": 1,
     "gameTypeStatus": "ON",
     "platformList": [
@@ -69,7 +69,7 @@
     ]
   },
   {
-    "gameType": "ELECTRONIC",
+    "gameType": "ACTION",
     "gameTypeSort": 1,
     "gameTypeStatus": "ON",
     "platformList": [
@@ -92,7 +92,7 @@
     ]
   },
   {
-    "gameType": "FISHING",
+    "gameType": "ADVENTURE",
     "gameTypeSort": 1,
     "gameTypeStatus": "ON",
     "platformList": [
@@ -115,7 +115,7 @@
     ]
   },
   {
-    "gameType": "LOTTERY",
+    "gameType": "THREE_D",
     "gameTypeSort": 1,
     "gameTypeStatus": "ON",
     "platformList": [
