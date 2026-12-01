@@ -48,7 +48,7 @@ const { hasPrev, hasNext, showAll, swiperRef, currentSlide, swiperHandler, gameC
     >
       <SwiperSlide v-for="(item, index) of gameCardPagination.pages" :key="index">
         <div class="game-wrap">
-          <van-image v-for="game of item" :key="game.id" class="game-card" lazy-load :src="game.logoFlag ? `https://game-logo.d-e-7-f.com/pre/style2/en/${game.logoFlag}.jpg` : game.background" />
+          <van-image v-for="game of item" :key="game.id" class="game-card" lazy-load @click="openGame(game)" :src="game.logoFlag ? `https://game-logo.d-e-7-f.com/pre/style2/en/${game.logoFlag}.jpg` : game.background" />
         </div>
       </SwiperSlide>
     </Swiper>

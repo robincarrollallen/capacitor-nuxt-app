@@ -1,3 +1,11 @@
+import { OS } from "@/enums/device"
+
+interface JsBridgeWindow extends Window {
+  jsBridge?: { postMessage: (event: string, data: string) => void }
+}
+
+const getJsBridge = () => (window as JsBridgeWindow).jsBridge
+
 export type ShareConfigType = "TikTok" | "WhatsApp" | "YouTube" | "Kwai" | "Twitter" | "Instagram" | "Facebook" | "Telegram" | "Email"
 
 /** 浏览器类型 */
@@ -17,6 +25,56 @@ export enum SOCIAL {
   OPEN_URL = "OPEN_URL",
 }
 
+export const IframeTrameTypes = {
+  PWA_PARAMS: "PWA_PARAMS",
+  OPEN_URL: "OPEN_URL",
+  IN_SERVICE_WORKER: "IN_SERVICE_WORKER",
+}
+
+const shareConfig = {
+  TikTok: ({ baseUrl }: { baseUrl: string }) =>
+    getPlatformUrl({
+      iosUrl: `https://www.tiktok.com/?text=${baseUrl}`,
+      androidUrl: `intent://www.tiktok.com/?text=${baseUrl}#Intent;package=com.zhiliaoapp.musically;scheme=https;end;`,
+      defaultUrl: `https://www.tiktok.com/?text=${baseUrl}`,
+    }),
+  WhatsApp: ({ baseUrl }: { baseUrl: string }) =>
+    getJsBridgeUrl(
+      `https://api.whatsapp.com/send?text=${baseUrl}`,
+      `whatsapp://send?text=${baseUrl}`,
+    ),
+  YouTube: ({ baseUrl }: { baseUrl: string }) =>
+    getPlatformUrl({
+      iosUrl: `youtube:/?text=${baseUrl}`,
+      androidUrl: `intent://www.youtube.com/?text=${baseUrl}#Intent;package=com.google.android.youtube;scheme=https;end;`,
+      defaultUrl: `https://www.youtube.com/?text=${baseUrl}`,
+    }),
+  Kwai: ({ baseUrl }: { baseUrl: string }) =>
+    getPlatformUrl({
+      iosUrl: `ikwai://home?target_url=${baseUrl}`,
+      androidUrl: `ikwai://home?target_url=${baseUrl}`,
+      defaultUrl: `https://www.kwai.com/?content=${baseUrl}`,
+    }),
+  Twitter: ({ content, shareUrl }: { content: string, shareUrl: string }) =>
+    `https://twitter.com/intent/tweet?text=${encodeURIComponent(content)}&url=${encodeURIComponent(shareUrl)}`,
+  Instagram: ({ baseUrl }: { baseUrl: string }) =>
+    getPlatformUrl({
+      iosUrl: `instagram:/?quote=${baseUrl}`,
+      androidUrl: `intent://instagram.com/#Intent;package=com.instagram.android;scheme=https;end`,
+      defaultUrl: `https://www.instagram.com/?quote=${baseUrl}`,
+    }),
+  Facebook: ({ content, shareUrl }: { content: string, shareUrl: string }) =>
+    getPlatformUrl({
+      iosUrl: `fb://share/?link=${shareUrl}`,
+      androidUrl: `https://m.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&t=${encodeURIComponent(content)}`,
+      defaultUrl: `https://m.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&t=${encodeURIComponent(content)}`,
+    }),
+  Telegram: ({ baseUrl }: { baseUrl: string }) =>
+    `https://t.me/share/url?url=${baseUrl}`,
+  Email: ({ baseUrl, recipient, subject }: { baseUrl: string, recipient: string, subject: string }) =>
+    `mailto:${recipient}?subject=${subject}&body=${baseUrl}`,
+}
+
 export function shareAgentUrl(type: ShareConfigType, shareUrl: string, name: string, agentShare = true) {
   const { t } = useI18n()
 
@@ -34,6 +92,16 @@ export function shareAgentUrl(type: ShareConfigType, shareUrl: string, name: str
   if (!url)
     return
   openUrl(url, type)
+}
+
+/**
+ * @description 打开游戏 Web 链接
+ * @param game 游戏数据（需包含 webUrl）
+ */
+export function openGame(game: Recordable) {
+  if (!game?.webUrl)
+    return
+  openUrl(game.webUrl, SOCIAL.OPEN_URL)
 }
 
 /**
@@ -97,52 +165,7 @@ export function addZeroWidthSpace(url: string): string {
   return modifiedUrl
 }
 
-const shareConfig = {
-  TikTok: ({ baseUrl }: { baseUrl: string }) =>
-    getPlatformUrl({
-      iosUrl: `https://www.tiktok.com/?text=${baseUrl}`,
-      androidUrl: `intent://www.tiktok.com/?text=${baseUrl}#Intent;package=com.zhiliaoapp.musically;scheme=https;end;`,
-      defaultUrl: `https://www.tiktok.com/?text=${baseUrl}`,
-    }),
-  WhatsApp: ({ baseUrl }: { baseUrl: string }) =>
-    getJsBridgeUrl(
-      `https://api.whatsapp.com/send?text=${baseUrl}`,
-      `whatsapp://send?text=${baseUrl}`,
-    ),
-  YouTube: ({ baseUrl }: { baseUrl: string }) =>
-    getPlatformUrl({
-      iosUrl: `youtube:/?text=${baseUrl}`,
-      androidUrl: `intent://www.youtube.com/?text=${baseUrl}#Intent;package=com.google.android.youtube;scheme=https;end;`,
-      defaultUrl: `https://www.youtube.com/?text=${baseUrl}`,
-    }),
-  Kwai: ({ baseUrl }: { baseUrl: string }) =>
-    getPlatformUrl({
-      iosUrl: `ikwai://home?target_url=${baseUrl}`,
-      androidUrl: `ikwai://home?target_url=${baseUrl}`,
-      defaultUrl: `https://www.kwai.com/?content=${baseUrl}`,
-    }),
-  Twitter: ({ content, shareUrl }: { content: string, shareUrl: string }) =>
-    `https://twitter.com/intent/tweet?text=${encodeURIComponent(content)}&url=${encodeURIComponent(shareUrl)}`,
-  Instagram: ({ baseUrl }: { baseUrl: string }) =>
-    getPlatformUrl({
-      iosUrl: `instagram:/?quote=${baseUrl}`,
-      androidUrl: `intent://instagram.com/#Intent;package=com.instagram.android;scheme=https;end`,
-      defaultUrl: `https://www.instagram.com/?quote=${baseUrl}`,
-    }),
-  Facebook: ({ content, shareUrl }: { content: string, shareUrl: string }) =>
-    getPlatformUrl({
-      iosUrl: `fb://share/?link=${shareUrl}`,
-      androidUrl: `https://m.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&t=${encodeURIComponent(content)}`,
-      defaultUrl: `https://m.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&t=${encodeURIComponent(content)}`,
-    }),
-  Telegram: ({ baseUrl }: { baseUrl: string }) =>
-    `https://t.me/share/url?url=${baseUrl}`,
-  Email: ({ baseUrl, recipient, subject }: { baseUrl: string, recipient: string, subject: string }) =>
-    `mailto:${recipient}?subject=${subject}&body=${baseUrl}`,
-}
-
 function getPlatformUrl({ iosUrl, androidUrl, defaultUrl }: { iosUrl: string, androidUrl: string, defaultUrl: string }) {
-  // @ts-ignore
   const systemStore = useSystemStore()
   if (systemStore.isIOS) {
     return iosUrl
@@ -154,8 +177,7 @@ function getPlatformUrl({ iosUrl, androidUrl, defaultUrl }: { iosUrl: string, an
 }
 
 function getJsBridgeUrl(jsBridgeUrl: string, defaultUrl: string) {
-  // @ts-ignore
-  return window.jsBridge ? jsBridgeUrl : defaultUrl
+  return getJsBridge() ? jsBridgeUrl : defaultUrl
 }
 
 /**
@@ -164,15 +186,14 @@ function getJsBridgeUrl(jsBridgeUrl: string, defaultUrl: string) {
  */
 export function openWindow(url: string) {
   const systemStore = useSystemStore() // 引入 systemStore
-  // @ts-ignore
-  if (window.jsBridge) {
+  const jsBridge = getJsBridge()
+  if (jsBridge) {
     const info = { url }
     if (systemStore.browser === BROWSER.WEBKIT) {
       window.open(url, "_blank")
     }
     const jsonStr = JSON.stringify(info)
-    // @ts-ignore
-    window.jsBridge.postMessage("openWindow", jsonStr)
+    jsBridge.postMessage("openWindow", jsonStr)
   }
   else {
     openUrl(url, SOCIAL.OPEN_URL)
@@ -187,15 +208,15 @@ export function openWindow(url: string) {
  */
 export async function sendPwaPramsToParent(params: Record<string, string>, type?: string, cb?: () => void) {
   if (isInIframe()) {
-    await window.parent.postMessage({ type: type || IframeTrameTypes.PWA_PARAMS, params }, "*")
+    window.parent.postMessage({ type: type || IframeTrameTypes.PWA_PARAMS, params }, "*")
   }
   else {
-    cb && cb()
+    cb?.()
     console.warn("unSafetyParent or use top window ", params)
   }
 }
 
-export const isSafetyParent = (win: Window = window) => window.name.includes("inner-iframe-app")
+export const isSafetyParent = (win: Window = window) => win.name.includes("inner-iframe-app")
 
 /**
  * 添加检查是否在 iframe 中的函数
@@ -207,13 +228,7 @@ export function isInIframe() {
     }
     return window.self !== window.top
   }
-  catch (e) {
+  catch {
     return false
   }
-}
-
-export const IframeTrameTypes = {
-  PWA_PARAMS: "PWA_PARAMS",
-  OPEN_URL: "OPEN_URL",
-  IN_SERVICE_WORKER: "IN_SERVICE_WORKER",
 }

@@ -11,7 +11,7 @@ const hotList = computed(() => {
 <template>
   <RollList :list="hotList" disabled-refresh column="4" gutter=".5rem">
     <template #default="{ item }">
-      <GameCard :item="item" />
+      <GameCard :item="item" @click="openGame(item)" />
     </template>
   </RollList>
 </template>
