@@ -1,61 +1,60 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-import { V_MODEL_KEY } from '@/enums'
+import { V_MODEL_KEY } from "@/enums"
 
 const props = defineProps<{
-	modelValue?: number | string // 父组件支持v-model
-	tabs?: {
-		text: string
-		value: string | number
-	}[]
+  modelValue?: number | string // 父组件支持v-model
+  tabs?: {
+    text: string
+    value: string | number
+  }[]
 }>()
 
 const emits = defineEmits([V_MODEL_KEY.VALUE])
 
-const tabsRef = ref(null)
+const tabsRef = ref<{ $el: HTMLElement } | null>(null)
 let resizeObserver: ResizeObserver | null = null
 
 const active = computed({
-	get() {
-		return props.modelValue ?? 0
-	},
-	set(value) {
-		emits(V_MODEL_KEY.VALUE, value)
-	}
+  get() {
+    return props.modelValue ?? 0
+  },
+  set(value: number | string) {
+    emits(V_MODEL_KEY.VALUE, value)
+  },
 })
 
 /** 更新Tab滑块宽度 */
-const updateBottomBarWidth = () => {
-	const activeTab = tabsRef.value.$el.querySelector('.van-tab--active')
-	if (activeTab) {
-		const width = activeTab.offsetWidth
-		tabsRef.value.$el.style.setProperty('--van-tabs-bottom-bar-width', `${width}px`)
-	}
+function updateBottomBarWidth() {
+  const el = tabsRef.value?.$el
+  const activeTab = el?.querySelector<HTMLElement>(".van-tab--active")
+  if (el && activeTab) {
+    el.style.setProperty("--van-tabs-bottom-bar-width", `${activeTab.offsetWidth}px`)
+  }
 }
 
 onMounted(() => {
-	if (tabsRef.value) {
-		// 监听尺寸变化
-		resizeObserver = new ResizeObserver(() => {
-			updateBottomBarWidth()
-		})
+  if (tabsRef.value) {
+    // 监听尺寸变化
+    resizeObserver = new ResizeObserver(() => {
+      updateBottomBarWidth()
+    })
 
-		const tabs = tabsRef.value.$el.querySelectorAll('.van-tab')
-		tabs.forEach(tab => resizeObserver?.observe(tab))
-	}
+    const tabs = tabsRef.value.$el.querySelectorAll<HTMLElement>(".van-tab")
+    tabs.forEach((tab: HTMLElement) => resizeObserver?.observe(tab))
+  }
 })
 
 onUnmounted(() => {
-	resizeObserver?.disconnect()
+  resizeObserver?.disconnect()
 })
 </script>
 
 <template>
-  <van-tabs ref="tabsRef" class="slider-tabs" v-model:active="active">
-		<slot>
-			<van-tab v-for="tab in props.tabs" :key="tab.value" :title="tab.text"></van-tab>
-		</slot>
-	</van-tabs>
+  <van-tabs ref="tabsRef" v-model:active="active" class="slider-tabs">
+    <slot>
+      <van-tab v-for="tab in props.tabs" :key="tab.value" :title="tab.text" />
+    </slot>
+  </van-tabs>
 </template>
 
 <style lang="less" scoped>

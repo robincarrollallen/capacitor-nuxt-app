@@ -1,5 +1,4 @@
 <script setup>
-import { ref, watch, onMounted } from 'vue'
 import { formatMoney } from '~/utils/format/number'
 
 const props = defineProps({
@@ -29,7 +28,7 @@ const formattedDisplayValue = computed(() => formatMoney(displayValue.value, pro
  * @param {number} endVal - Animation target value
  * @param {number} duration - Animation duration (milliseconds)
  */
-const animateValue = (startVal, endVal, duration) => {
+function animateValue(startVal, endVal, duration) {
 	const startTime = performance.now() // Animation start time
 
 	const step = (currentTime) => {

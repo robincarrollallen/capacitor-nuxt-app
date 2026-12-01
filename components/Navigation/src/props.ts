@@ -1,5 +1,3 @@
-import type { ExtractPropTypes } from 'vue'
-
 export const NavigationProps = {
 	title: {
 		type: String,
@@ -19,4 +17,4 @@ export const NavigationProps = {
 	}
 }
 
-export type NavigationProps = ExtractPropTypes<typeof NavigationProps>
+export type NavigationPropsType = ExtractPropTypes<typeof NavigationProps>

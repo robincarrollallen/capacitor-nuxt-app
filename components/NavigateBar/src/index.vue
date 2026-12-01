@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { useRouter } from "vue-router"
 import { NavigationBarProps } from "./props"
 
 defineOptions({
@@ -10,11 +9,15 @@ const props = defineProps(NavigationBarProps)
 
 const slots = useSlots()
 const router = useRouter()
+
+function goBack() {
+  router.back()
+}
 </script>
 
 <template>
   <header>
-    <van-nav-bar v-bind="$attrs" @click-left="router.back()">
+    <van-nav-bar v-bind="$attrs" @click-left="goBack">
       <template v-if="slots.left || props.leftText" #left>
         <slot name="left">
           {{ props.leftText }}

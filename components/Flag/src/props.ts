@@ -1,5 +1,3 @@
-import type { ExtractPropTypes } from 'vue'
-
 export const flagProps = {
 	iso: {
 		type: String,
